@@ -52,7 +52,8 @@ Not used from any of them: their wording, outcome claims, "junk removal" phrasin
 
 ## Tools and prompts used
 - **Writing:** Claude (drafting). **Model:** Claude Sonnet 5.5 (claude-sonnet-5-5), the model identified in the session when these files were saved on 2026-11-28. The model can be switched mid-conversation, and this session has no per-message model record, so earlier drafting turns are not independently verified as Sonnet 5.5.
-- **Design:** Canva (proposed). The tool register has no design-tool row.
+- **Design:** Canva Pro. One-page referral PDF created and edited in Canva.
+- **Canva template link:** https://canva.link/iq2s1f91f38nqzo
 - **Sending:** none. Nothing will be sent.
 - **Prompts (summary):** draft the C2-A02 one-page partner referral PDF under the email station. Revise to remove the family liaison, the photo claim and the QR code. Check consistency with C2-A01. Fix the layout dimensions. Differentiate from Lisa's 1-pager, the Realtor Referral Sheet and C2-A09. Remove the biography and consultation sentence, and use the plain URL.
 - **C2-A01 files:** read for the consistency check only. Not reproduced.
