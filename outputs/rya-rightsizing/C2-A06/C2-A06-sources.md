@@ -74,7 +74,7 @@ Source references were identified during drafting in Claude and require Human QA
 
 **Full Canva AI design conversation:** Prompt history retained in the original Canva AI thread.
 
-## Final Design
+## Version 1 Design — Historical
 
 **Editable Canva link:**  
 https://canva.link/acs8t5idkbrgkbn
@@ -119,7 +119,7 @@ Version 1 has been retained for documentation purposes.
 - Image: C2-A06-static-post-v2.png
 - Copy: C2-A06-copy-v2.md
 - Sources: C2-A06-sources.md
-- Canva: https://canva.link/acs8t5idkbrgkbn
+- Canva public view link: https://canva.link/8bvrz9nbbt1oyxw
 
 ### Final Visual Design
 
