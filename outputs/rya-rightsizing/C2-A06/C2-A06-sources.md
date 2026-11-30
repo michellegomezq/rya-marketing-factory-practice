@@ -96,3 +96,95 @@ https://canva.link/acs8t5idkbrgkbn
 - [ ] Do not publish until required approvals are complete.
 
 **Current status:** DRAFT — Awaiting Human QA and client approval.
+
+---
+
+## Version 2 — Revised Community Post
+Date: 2026-11-29
+Status: DRAFT — Awaiting Human QA
+
+### Revision Summary
+
+Version 2 replaces the generic cozy living room image
+with Lisa Fisher's original "blue chair2" portrait to
+better match the official C2-A06 content calendar.
+
+The revised post focuses on Lisa's community connections
+and uses the updated eyebrow "Rooted in community."
+
+Version 1 has been retained for documentation purposes.
+
+### Final Deliverables
+
+- Image: C2-A06-static-post-v2.png
+- Copy: C2-A06-copy-v2.md
+- Sources: C2-A06-sources.md
+- Canva: https://canva.link/acs8t5idkbrgkbn
+
+### Final Visual Design
+
+- Format: Single static Instagram/Facebook post
+- Dimensions: 1080 × 1350 px
+- Photograph: blue chair2 (Lisa Fisher alone)
+- Photo layout: Full-width rectangular crop at the top
+- Background: Warm Cream #F8F7F2
+- Transition: Soft curved edge below the photograph
+- Decoration: Subtle leaf on the right
+- Logo: Original Rya Rightsizing logo
+- Logo decoration: Pale Blue sunburst rays
+- Headline font: Adonis Web
+- Supporting font: Pontano Sans
+
+### Exact On-Image Text
+
+Eyebrow: Rooted in community.
+
+Headline: You don't have to navigate this alone.
+
+CTA: Learn how we can help your family
+
+Logo: Rya Rightsizing
+
+### Tools and AI Documentation
+
+- Claude: Concept development, captions, hooks, visual
+  brief and alt text revisions.
+- ChatGPT: Content review, calendar alignment, design
+  feedback and documentation support.
+- Canva AI: Initial design generation.
+- Canva Pro: Manual design editing, typography,
+  photograph replacement and PNG export.
+
+The final portrait is an existing photograph supplied
+in the client's materials, not an AI-generated person.
+
+The original Version 1 design used a cozy home image
+from the Canva AI workflow. Version 2 replaced it
+with Lisa's portrait.
+
+### Sources
+
+- content-calendar.csv: C2-A06 official requirements
+- brand-book.md Section 1: Lisa's background
+- brand-book.md Section 13: Portrait references
+- brand-book.md Sections 10–12: Visual identity
+- positioning.md: Community positioning
+- voice-and-tone.md: Messaging and tone
+- offer.md: Service wording
+- guardrails.md: Content and image restrictions
+- social/SKILL.md: Social station requirements
+
+### Outstanding Verification
+
+- [ ] Human QA by a team member
+- [ ] Confirm the photographer and public-use rights
+      for the blue chair2 photograph
+- [ ] Confirm Lisa's current board memberships
+- [ ] Confirm public wording about Better at Home
+- [ ] Confirm permission to name the two societies
+- [ ] Confirm Instagram and Facebook destination links
+- [ ] Confirm the source of the decorative leaf
+- [ ] Confirm final client approval before publication
+
+The asset is a student-project draft. It has not
+been published or approved for public use.
