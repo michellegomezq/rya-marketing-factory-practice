@@ -11,7 +11,7 @@ Status: DRAFT — Awaiting Human QA
 | Initial copy and visual brief | Claude AI |
 | Copy review and revisions | ChatGPT |
 | Design generation and editing | Canva AI and Canva Pro |
-| Final image | C2-A06-static-post-v1.png |
+| Original image (v1) | C2-A06-static-post-v1.png |
 | Design format | Instagram/Facebook static post, 1080 × 1350 px |
 | Canva design | https://canva.link/acs8t5idkbrgkbn |
 | Publishing status | Not published |
