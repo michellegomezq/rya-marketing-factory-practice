@@ -110,7 +110,7 @@ There is no separate name line on the image.
 
 **Final design:** `C2-A06-static-post-v2.png`
 
-**Canva link:** https://canva.link/acs8t5idkbrgkbn
+**Canva link:** https://canva.link/8bvrz9nbbt1oyxw
 
 ## Alt Text
 
