@@ -116,7 +116,7 @@ There is no separate name line on the image.
 
 **Instagram**
 
-Lisa Fisher smiles from a teal armchair. Text reads: "Rooted in community. You don't have to navigate this alone."
+Lisa Fisher, teal chair. Text: Rooted in community. You don’t have to navigate this alone. Learn how we can help your family.
 
 **Facebook**
 
