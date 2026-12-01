@@ -53,10 +53,19 @@ Not used from any of them: their wording, outcome claims, "junk removal" phrasin
 ## Tools and prompts used
 - **Writing:** Claude (drafting). **Model:** Claude Sonnet 5.5 (claude-sonnet-5-5), the model identified in the session when these files were saved on 2026-11-28. The model can be switched mid-conversation, and this session has no per-message model record, so earlier drafting turns are not independently verified as Sonnet 5.5.
 - **Design:** Canva Pro. One-page referral PDF created and edited in Canva.
-- **Canva template link:** https://canva.link/iq2s1f91f38nqzo
+- **Canva public view link (current, view-only):** https://canva.link/p0ks2sxhidi7rze
 - **Sending:** none. Nothing will be sent.
 - **Prompts (summary):** draft the C2-A02 one-page partner referral PDF under the email station. Revise to remove the family liaison, the photo claim and the QR code. Check consistency with C2-A01. Fix the layout dimensions. Differentiate from Lisa's 1-pager, the Realtor Referral Sheet and C2-A09. Remove the biography and consultation sentence, and use the plain URL.
 - **C2-A01 files:** read for the consistency check only. Not reproduced.
+
+## PDF production / peer QA check (2026-11-30)
+- **Current PDF:** `C2-A02-referral-onepager-v1.pdf` (corrected export retained under the original filename; the earlier PDF is replaced).
+- **Design source:** Canva public view link: https://canva.link/p0ks2sxhidi7rze
+- **CTA update:** Deep Blue `#557687` with white text, following Camila's peer QA feedback; colour fill confirmed in exported PDF.
+- **PDF properties checked:** one page, US Letter portrait (612 × 792 pt); selectable text.
+- **PDF link annotations checked:** `mailto:lisa@ryarightsizing.com` and `https://www.ryarightsizing.com`; both are present as clickable PDF links.
+- **Review stage:** revised version is **In review**, awaiting Camila's confirmation. No client/Lisa approval has been granted; no send or publication.
+- **Accessibility caveat:** selectable text and two working link annotations were confirmed. Full tagged-PDF/assistive-technology accessibility and alt text were **not** independently verified.
 
 ## Open items
 
@@ -70,7 +79,7 @@ Not used from any of them: their wording, outcome claims, "junk removal" phrasin
 **Still open from earlier**
 6. **Consent basis and sender:** none established. Proposed: attach by hand to replies to C2-A01. Not legal advice. Check against current CASL guidance.
 7. **Mailing address:** not on the PDF, but needed in the sending email's CASL footer. None in the context pack.
-8. **C2-A11 link:** pending from Nadia. Add it, and optionally a QR code, in a `-v2` once it exists. Do not invent it.
+8. **C2-A11 link:** pending from Nadia. Add it, and optionally a QR code, in a future revision once it exists. Do not invent it.
 9. **Canva:** add a design-tool row to the tool register.
 10. **Timing:** planned for Nov 23, so now behind schedule.
 11. **Partner tone and "we" vs. Lisa's first person:** voice-and-tone.md [TBC].
@@ -90,5 +99,5 @@ Not used from any of them: their wording, outcome claims, "junk removal" phrasin
 | Distinct from Lisa's materials and C2-A09 | Pass, based on the descriptions in C2-A01 sources. To verify against the files |
 | No pressure or urgency; banned words | Pass |
 | Privacy: no client names, stories or photos | Pass |
-| Accessibility and one-page fit | Pass in plan, to verify in the Canva export |
+| Accessibility and one-page fit | One-page US Letter PDF, selectable text and both clickable links verified; full tagging/alt text not independently confirmed |
 | Lisa's approval before sending | Pending |

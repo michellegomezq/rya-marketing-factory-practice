@@ -8,6 +8,9 @@ Status: DRAFT – awaiting review (Awaiting Human QA)
 
 **Project note:** Academic (MARK 3890) classroom draft. Not approved by Lisa or the client. Nothing will be sent or published. Open items are in `C2-A02-sources.md`.
 
+**Current PDF for peer QA:** `C2-A02-referral-onepager-v1.pdf` (corrected export, retaining the original filename; the previous PDF content is replaced).
+**Canva public view link (view only):** https://canva.link/p0ks2sxhidi7rze
+
 ## Brief
 - **Calendar row:** Week 5 · Referral resource (one-page PDF) · personalized email, LinkedIn, direct outreach · real estate professionals (+ Sandwich Generation) · C2 Referral Relationships, Build trust
 - **Email type and count:** Companion piece, not an email. C2-A01 carries the email. No new subject lines, preview text or body.
@@ -91,14 +94,21 @@ Tool: Canva (the tool register has no design-tool row yet; confirm).
 
 **Accessibility.** Text-based PDF export. Live links for email and website. Alt text for the logo and graphics. No meaning carried by colour alone.
 
+## Peer QA revision log (2026-11-30)
+- Updated the PDF CTA background to Rya's working Deep Blue `#557687`, with white text, following Camila's feedback.
+- Activated and verified the PDF's live email (`mailto:lisa@ryarightsizing.com`) and website (`https://www.ryarightsizing.com`) links.
+- Re-exported the one-page, US Letter portrait PDF as `C2-A02-referral-onepager-v1.pdf`, keeping the original filename while replacing its previous content with the corrected version.
+- Canva public view link: https://canva.link/p0ks2sxhidi7rze
+- Peer QA confirmation of this revised version is still pending. Client/Lisa approval and permission to publish or send have **not** been obtained.
+
 ## Disclosure and open items
 - **AI disclosure needed?** Not in the PDF itself. No AI images, quotes or personas. Suggested calendar wording: "Drafted with AI assistance and reviewed by the marketing team." Use only once the team review has happened.
 - **Assumptions to validate with the client:** see `C2-A02-sources.md`.
 - **[NEEDS CLIENT INPUT] items:** see `C2-A02-sources.md`.
 
-## Calendar update (to apply later, after approval)
+## Calendar handoff (current draft status; final completion after peer QA)
 - **AI use:** AI-assisted
-- **AI disclosure:** Drafted with AI assistance and reviewed by the marketing team.
-- **Output link:** outputs/rya-rightsizing/C2-A02/
-- **Canva link:** add after build
+- **AI disclosure:** Drafted with AI assistance. Peer Human QA of the revised PDF is pending.
+- **Output link:** https://github.com/michellegomezq/rya-marketing-factory-practice/tree/main/outputs/rya-rightsizing/C2-A02
+- **Canva link:** https://canva.link/p0ks2sxhidi7rze
 - **Status:** In review
