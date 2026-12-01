@@ -1,190 +1,110 @@
 Station: social  
-Date: 2026-11-29  
-Status: DRAFT — Awaiting Human QA
+Initial asset date: 2026-11-29  
+Documentation update: 2026-11-30  
+Asset ID: C2-A06  
+Status: DRAFT — Peer Human QA follow-up pending; not approved for publication
 
-# Sources: C2-A06 — Rya in the Community
+# C2-A06 — Rya in the Community — Sources and QA Documentation
 
-## Tools Used
+> **Version-control note:** **v2 is the current version for peer QA.** The older v1 copy, image and Canva link are retained for history only. This file supersedes the v1-first wording from the original sources document.
 
-| Item | Details |
+## Current Version (v2) — Deliverables
+
+| Element | Current reference |
 |---|---|
-| Initial copy and visual brief | Claude AI |
-| Copy review and revisions | ChatGPT |
-| Design generation and editing | Canva AI and Canva Pro |
-| Original image (v1) | C2-A06-static-post-v1.png |
-| Design format | Instagram/Facebook static post, 1080 × 1350 px |
-| Canva design | https://canva.link/acs8t5idkbrgkbn |
-| Publishing status | Not published |
+| Final draft image for review | `C2-A06-static-post-v2.png` |
+| Current captions, visual brief and alt text | `C2-A06-copy-v2.md` |
+| Current Canva **public view** link | https://canva.link/8bvrz9nbbt1oyxw |
+| Image size (verified on the PNG) | 1080 × 1350 px (4:5), Instagram and Facebook |
+| Calendar asset | C2-A06 · C2 Referral Relationships · Week 7 · Dec 7, 2026 planned publication |
+| Content pillar | Community connection |
+| Primary audience | Active Seniors (65+); secondary: community connectors |
+| CTA | “Learn how we can help your family” |
+| Peer QA / release | Academic peer QA follow-up pending. No Lisa/client sign-off; not posted or published |
 
-## Source Materials
+## Source-to-Claim Verification
 
-| Information | Source |
+| Claim or choice in v2 | Source / evidence | Assessment |
+|---|---|---|
+| Lisa Fisher is the founder of Rya Rightsizing | `context/brand-book.md` §1; `context/positioning.md` §6 | Supported in project sources |
+| Lisa's connection with Better at Home and the friendship that influenced her work | `context/brand-book.md` §1; `context/positioning.md` §6 | Supported as her background, **not** a claim of an active partnership or referral arrangement |
+| Lisa sits on two community-society boards | `context/brand-book.md` §1; `context/positioning.md` §6 (website-derived) | Supported in the project materials; **current roles/public wording not independently reconfirmed**. Current captions avoid naming the societies individually |
+| “You don't have to navigate this alone.” | `context/brand-book.md` §8; `context/voice-and-tone.md` | Brand-aligned signature phrase |
+| “Learn how we can help your family” | `calendar/content-calendar.csv` row C2-A06 | Exact planned CTA |
+| North and West Vancouver / Sea to Sky service area | `context/brand-book.md` §3; `context/positioning.md` | Supported by project context |
+| Week 7 static post; one Lisa-only portrait; Instagram and Facebook | `calendar/content-calendar.csv` row C2-A06 | Matches current v2 |
+| Warm Cream, Slate, Pale Blue, Dusty Blue and the official logo | `context/brand-book.md` §§10–12 | Palette and identity references |
+| Independent community video later, asset C2-A07 | `calendar/content-calendar.csv` rows C2-A06 and C2-A07 | Planned content-flow relationship only; no finished video or live link yet |
+| AI and image guardrails | `context/guardrails.md` §§2–3 | Human review, image provenance and client approval required before publication |
+
+**Client-approval distinction:** “Supported by the project context” is not the same as Lisa confirming current affiliations, authorizing publication, or approving the photograph's public use.
+
+## Current Visual (v2)
+
+- **Actual image inspected:** `C2-A06-static-post-v2.png` (1080 × 1350 px).
+- **Portrait:** `blue chair2`, the supplied Lisa-only photograph. The image shows Lisa seated in a teal upholstered armchair, wearing an olive-toned jacket and jeans.
+- **Layout:** Upper portrait, softly curved white/cream transition, Warm Cream text area, terracotta leaf illustration at right, pale blue rays behind the Rya Rightsizing wordmark, narrow pale blue lower band.
+- **Exact on-image text:** “Rooted in community.” / “You don’t have to navigate this alone.” / “Learn how we can help your family” / “Rya Rightsizing”.
+- **Photo provenance:** Existing portrait from Lisa's October 2026 photo library as catalogued in `brand-book.md` §13. The portrait is **not AI-generated**. Public-use and photographer rights have not been independently verified.
+- **Decorative leaf:** Source (Canva element vs. AI-generated design element) not yet verified. Confirm if a public disclosure is needed; do not call it a photograph or client artwork.
+- **Do not describe this as:** a real client interaction, an AI-generated person, or an illustrative living room. Those descriptions apply to neither the current image nor the current production source.
+
+## AI Tools and Disclosure — v2
+
+| Step | Tool and actual use |
 |---|---|
-| Lisa Fisher is the founder of Rya Rightsizing | `context/brand-book.md`, Section 1 |
-| Lisa's background in volunteering | `context/brand-book.md`, Section 1; `context/positioning.md`, Section 6 |
-| Signature phrase: "You don't have to navigate this alone." | `context/brand-book.md`, Section 8; `context/voice-and-tone.md`, Section 3 |
-| CTA: "Learn how we can help your family" | `calendar/content-calendar.csv`, C2-A06 row |
-| Target audience | `calendar/content-calendar.csv`, C2-A06 row |
-| Service area | `context/brand-book.md`, Section 3 |
-| Brand colours, typography and logo guidance | `context/brand-book.md`, Sections 10–12 |
-| Brand messaging and guardrails | `context/positioning.md`, `context/voice-and-tone.md`, `context/guardrails.md` |
+| Initial copy and creative ideas | Claude AI |
+| Copy review and documentation | ChatGPT |
+| Initial (v1) imagery / concept | Canva AI design workflow |
+| Current v2 assembly, manual image replacement, layout and export | Canva / Canva Pro |
+| Current portrait | Supplied original Lisa photograph `blue chair2` — **not** an AI-generated likeness |
 
-Source references were identified during drafting in Claude and require Human QA against the current project files.
+**Internal AI disclosure / calendar handoff (proposed, pending peer QA):**  
+“AI-assisted draft. Claude and ChatGPT assisted with copy and review; Canva AI was used for an earlier visual concept. The current image uses Lisa's supplied portrait. Awaiting peer Human QA.”
 
-## Design Documentation
+**Public-facing AI disclosure decision:** The current v2 does **not** use an AI-generated person or a claimed client scene. Under `guardrails.md` §3, AI assistance in drafting text alone does not automatically require a public-facing label. Before actual publication, verify whether the decorative leaf or any other final visual element was significantly AI-generated or altered in a way that could mislead; disclose if required. **Do not use** “reviewed by the marketing team” until that review has actually been completed.
 
-**Visual concept:** A warm, lived-in living room communicating comfort, familiarity and reassurance.
+**Full tool-prompt transcripts:** The original Canva AI thread retains the visual prompts. High-level prompts: create/revise a warm static community post, apply Rya visual system and exact calendar CTA; then replace the illustrative v1 living room with the supplied Lisa-only portrait, preserve the original official wordmark and export the updated v2 PNG. Claude developed the first captions/visual brief; ChatGPT assisted in reviewing the result. Model/version-level execution logs were not independently verified.
 
-**Elements shown:** Armchair, knitted blanket, wooden furniture, books, lamp, teacup and natural sunlight.
+## How C2-A06 Connects to C2-A07
 
-**Brand palette:**
-- Warm Cream: #F8F7F2
-- Slate: #505C62
-- Dusty Blue: #7DA3B5
-- Pale Blue: #CCE3EA
-- Sand: #EFE3D7
-- Terracotta: #CA8161
+- C2-A06 is an independent, community-centred static social post meant to introduce Lisa's community perspective.
+- C2-A07 is a **separate 5–8 minute educational video** planned for community groups, with a narration/script and eventual video file; the production prompt has been sent to Isabel for review, but the finished video and its QA are not complete.
+- The v2 copy contains **optional** teaser lines for Instagram and Facebook, clearly marked **ON HOLD**. They should not be included or linked until C2-A07 is complete, approved and has a confirmed release/destination. No video URL is supplied or invented.
+- The current captions remain usable as academic drafts without those optional teaser lines; no edits to the static image are needed to make the relationship clear.
 
-**Typography:**
-- Headline: Adonis Web
-- Supporting text: Pontano Sans
+## Pending Peer QA vs. Publication Dependencies
 
-**Logo:** Original Rya Rightsizing logo supplied in Lisa's brand materials and reused from the approved design source.
+**Peer QA:** A teammate must confirm the current v2 copy, image, alt text, CTA and documented sources. Previous feedback prompted this documentation update; it should **not** be recorded as “QA PASS” until Camila explicitly confirms it.
 
-**Image provenance:** The design was generated through Canva AI and manually edited in Canva. Whether the living-room photograph itself is AI-generated or sourced from Canva's stock library has not been confirmed.
+**For future publication (not necessarily blockers to academic peer QA):**
+- Confirm Lisa's current board roles, and whether she wishes to name Making Connections Community Society and Squamish Seniors Living Society publicly. The current v2 captions do **not** name them, but they do say “board member of two community societies.”
+- Confirm the Better at Home wording reflects Lisa's approved account, without implying an active partnership.
+- Confirm that Lisa's `blue chair2` portrait has appropriate public-use/photographer permissions.
+- Confirm the origin and permissions of the decorative leaf and any needed visual AI disclosure.
+- Confirm Instagram bio and Facebook destination URLs (currently placeholders in v2 copy).
+- Obtain Lisa/client sign-off before posting. Do not publish the student-project draft as if it were client-approved.
 
-**Image representation:** The home is an illustrative background. It must not be described as an actual Rya client home or completed project.
+## Historical Version (v1) — Not the Current QA Target
 
-## AI Use and Disclosure
+| Element | Archived reference |
+|---|---|
+| Image | `C2-A06-static-post-v1.png` (cozy living-room concept) |
+| Copy | `C2-A06-copy-v1.md` |
+| Canva link for v1 only | https://canva.link/acs8t5idkbrgkbn |
+| Image provenance | Canva AI design workflow; source of the v1 living-room photograph was not definitively classified as stock vs. AI-generated |
 
-- Claude AI assisted with the initial written content and creative direction.
-- ChatGPT assisted with reviewing and revising the copy and documenting the asset.
-- Canva AI assisted with generating the visual design.
-- Canva was used to edit the final layout, typography and logo placement.
-- The origin of the background photograph requires confirmation.
-- Any required disclosure and client permission for AI-generated imagery must be resolved before publishing.
+The original v1 is retained for audit/history. Its old Canva link and photo description are **not** current v2 instructions; do not paste them into the calendar or give them to Camila as the active design.
 
-**AI disclosure status:** [NEEDS CLIENT REVIEW]
+## Proposed Calendar Handoff (Do Not Edit Group Calendar Here)
 
-## Prompt Documentation
+| Field | Proposed value |
+|---|---|
+| Status | `In review` (until peer QA is confirmed) |
+| Output link | `outputs/rya-rightsizing/C2-A06/` in the team repository, once the v2 files are accepted there |
+| Canva link | https://canva.link/8bvrz9nbbt1oyxw |
+| AI use | AI-assisted |
+| AI disclosure | Drafted with AI assistance; peer Human QA of v2 pending. Current portrait is supplied, not AI-generated |
+| Notes for Lisa | Confirm board roles/wording, Better at Home wording, portrait public-use rights, approved CTA destinations and C2-A07 video publication details before public use |
 
-**Claude — concept revision:** Requested a warm, homey static Instagram/Facebook post for active older adults and families, replacing modern luxury interiors with a cozy living-room concept. Requested minimal on-image text, captions, alt text, Canva layout specifications and image guidance.
-
-**Canva AI — visual direction:** Requested a professional 1080 × 1350 px static post showing a cozy, traditional living room, warm natural lighting, comfortable furnishings, muted Rya brand colours, the exact signature headline, the approved CTA and space for the official logo.
-
-**Full Canva AI design conversation:** Prompt history retained in the original Canva AI thread.
-
-## Version 1 Design — Historical
-
-**Editable Canva link:**  
-https://canva.link/acs8t5idkbrgkbn
-
-**Export:**  
-`C2-A06-static-post-v1.png`
-
-**Copy document:**  
-`C2-A06-copy-v1.md`
-
-## Pending Verification and Approval
-
-- [ ] Human QA of copy, design and source references.
-- [ ] Lisa's approval for public use.
-- [ ] Confirm whether the background photograph is AI-generated or stock.
-- [ ] Confirm image permission and any required AI disclosure.
-- [ ] Confirm Instagram bio and Facebook link destinations.
-- [ ] Verify the exact campaign and content pillar against the calendar.
-- [ ] Do not publish until required approvals are complete.
-
-**Current status:** DRAFT — Awaiting Human QA and client approval.
-
----
-
-## Version 2 — Revised Community Post
-Date: 2026-11-29
-Status: DRAFT — Awaiting Human QA
-
-### Revision Summary
-
-Version 2 replaces the generic cozy living room image
-with Lisa Fisher's original "blue chair2" portrait to
-better match the official C2-A06 content calendar.
-
-The revised post focuses on Lisa's community connections
-and uses the updated eyebrow "Rooted in community."
-
-Version 1 has been retained for documentation purposes.
-
-### Final Deliverables
-
-- Image: C2-A06-static-post-v2.png
-- Copy: C2-A06-copy-v2.md
-- Sources: C2-A06-sources.md
-- Canva public view link: https://canva.link/8bvrz9nbbt1oyxw
-
-### Final Visual Design
-
-- Format: Single static Instagram/Facebook post
-- Dimensions: 1080 × 1350 px
-- Photograph: blue chair2 (Lisa Fisher alone)
-- Photo layout: Full-width rectangular crop at the top
-- Background: Warm Cream #F8F7F2
-- Transition: Soft curved edge below the photograph
-- Decoration: Subtle leaf on the right
-- Logo: Original Rya Rightsizing logo
-- Logo decoration: Pale Blue sunburst rays
-- Headline font: Adonis Web
-- Supporting font: Pontano Sans
-
-### Exact On-Image Text
-
-Eyebrow: Rooted in community.
-
-Headline: You don't have to navigate this alone.
-
-CTA: Learn how we can help your family
-
-Logo: Rya Rightsizing
-
-### Tools and AI Documentation
-
-- Claude: Concept development, captions, hooks, visual
-  brief and alt text revisions.
-- ChatGPT: Content review, calendar alignment, design
-  feedback and documentation support.
-- Canva AI: Initial design generation.
-- Canva Pro: Manual design editing, typography,
-  photograph replacement and PNG export.
-
-The final portrait is an existing photograph supplied
-in the client's materials, not an AI-generated person.
-
-The original Version 1 design used a cozy home image
-from the Canva AI workflow. Version 2 replaced it
-with Lisa's portrait.
-
-### Sources
-
-- content-calendar.csv: C2-A06 official requirements
-- brand-book.md Section 1: Lisa's background
-- brand-book.md Section 13: Portrait references
-- brand-book.md Sections 10–12: Visual identity
-- positioning.md: Community positioning
-- voice-and-tone.md: Messaging and tone
-- offer.md: Service wording
-- guardrails.md: Content and image restrictions
-- social/SKILL.md: Social station requirements
-
-### Outstanding Verification
-
-- [ ] Human QA by a team member
-- [ ] Confirm the photographer and public-use rights
-      for the blue chair2 photograph
-- [ ] Confirm Lisa's current board memberships
-- [ ] Confirm public wording about Better at Home
-- [ ] Confirm permission to name the two societies
-- [ ] Confirm Instagram and Facebook destination links
-- [ ] Confirm the source of the decorative leaf
-- [ ] Confirm final client approval before publication
-
-The asset is a student-project draft. It has not
-been published or approved for public use.
+**Current status: DRAFT — Awaiting peer QA. Lisa/client approval and publication have not occurred.**

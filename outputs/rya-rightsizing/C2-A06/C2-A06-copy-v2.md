@@ -1,7 +1,8 @@
 Station: social  
 Date: 2026-11-29  
-Status: DRAFT — Awaiting Human QA  
-Version: v2 — Revised to match C2-A06 Concept v3.2
+Status: DRAFT — Human QA follow-up pending; not approved for publication  
+Version: v2 — Current design and copy (v1 retained for historical reference)  
+Documentation updated: 2026-11-30
 
 # C2-A06 — Rya in the Community
 
@@ -71,7 +72,9 @@ We're also preparing a video introduction to rightsizing, made for families and 
 
 We're also preparing a video introduction to rightsizing, made for families and community groups. We'll share it here when it's ready.
 
-Do not include either line in the published captions until the video and publication plans are confirmed.
+**Production handoff:** C2-A06 introduces the topic and community-centred approach; C2-A07 is the separate 5–8 minute narrated educational video planned for community groups. The C2-A07 production prompt has been sent to Isabel for review; the finished video and distribution link are not yet available. C2-A06 is a self-contained static post and does not require a video URL. The optional teaser sentences above are on hold; do not publish them or insert a placeholder video link until C2-A07 has passed Human QA and its release is confirmed.
+
+Do not include either optional line in the published captions until the video and publication plans are confirmed.
 
 ## Exact On-Image Text
 
@@ -122,6 +125,14 @@ Lisa Fisher, teal chair. Text: Rooted in community. You don’t have to navigate
 
 Lisa Fisher smiles while seated in a teal armchair, wearing an olive-coloured jacket. Below her portrait is a warm cream section with a curved edge and a decorative leaf. The text reads: "Rooted in community. You don't have to navigate this alone. Learn how we can help your family." The official Rya Rightsizing logo appears over pale blue sunburst rays near the bottom.
 
+## AI Use and Disclosure — v2
+
+- **Writing:** Claude drafted the initial concept and captions; ChatGPT assisted with copy review and documentation. Human QA of the revised post is not yet confirmed.
+- **Visual production:** Canva AI was used in the earlier concept (v1). The current v2 uses the existing `blue chair2` portrait supplied with Lisa's project photos, not a generated likeness. Canva Pro was used to assemble/edit the layout; the provenance of the decorative leaf element is still to be checked.
+- **Internal AI-use record:** `AI-assisted draft. Copy developed with Claude and ChatGPT; initial concept developed with Canva AI; final v2 uses Lisa's supplied portrait. Awaiting Human QA.`
+- **Public disclosure:** Text drafting assistance alone does not automatically call for an on-post label under `guardrails.md` §3. Do not claim the image or the post has already been reviewed. Reassess disclosure before any public use if AI-generated or significantly altered visual elements could mislead viewers.
+- **Human QA is separate from client approval:** The draft can receive academic peer QA while Lisa's confirmations and publication permissions remain open.
+
 ## Open Items
 
 - [ ] Human QA by a team member.
@@ -145,4 +156,4 @@ Lisa Fisher smiles while seated in a teal armchair, wearing an olive-coloured ja
 - Canva AI was used during design development; the final portrait is a supplied photograph, not an AI-generated person.
 - All factual and permission-sensitive items remain subject to verification before publication.
 
-**Current status: DRAFT — Awaiting Human QA. Not approved for publication.**
+**Current status: DRAFT — Peer Human QA follow-up pending. Not approved for publication.**
