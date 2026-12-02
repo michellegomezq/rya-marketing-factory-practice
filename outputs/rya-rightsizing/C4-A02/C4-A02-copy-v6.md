@@ -2,10 +2,10 @@ Station: email
 Date: 2026-12-02
 Asset ID: C4-A02
 Context used: calendar/content-calendar.csv (row C4-A02; rows C2-A04, C2-A09, C3-A01 for dependency status; the calendar snapshot available in this session is out of date for C2-A09 and C3-A01, see Brief flag 5) · skills/content/email/SKILL.md · context/brand-book.md · context/voice-and-tone.md · context/guardrails.md · context/offer.md · context/personas.md · context/positioning.md · context/marketing-plan.md · playbook/tool-register.md · outputs/README.md · Michelle's Dec 1, 2026 QA-revision notes and Camila's Human QA feedback relayed on Dec 2, 2026 (dependency statuses) · reference materials supplied by Michelle on Dec 2, 2026: Rya_Rightsizing_landing_page.png (C2-A04 screenshot), C2-A09_referral_card.pdf, C3-A01-copy-v2.md. **Not accessed in this session:** the latest team Content Calendar and the live or public versions of the three resources
-Status: DRAFT — Awaiting final Human QA
-Revision: v6. Supersedes C4-A02-copy-v5.md. C4-A02-copy-v1.md to C4-A02-copy-v5.md are kept unchanged. **NOT READY TO SEND.** Lisa's publication approval has not been requested and has not been given. Camila's final Human QA has not taken place, and no QA PASS is claimed.
+Status: HUMAN QA PASS — Camila Chocontá — December 2, 2026 (academic approval). NOT READY TO SEND.
+Revision: v6. Supersedes C4-A02-copy-v5.md. C4-A02-copy-v1.md to C4-A02-copy-v5.md remain unchanged. **Human QA PASS confirmed by Camila Chocontá on December 2, 2026.** The approved newsletter copy and design are unchanged. **NOT READY TO SEND.** Lisa's publication approval and all send-stage requirements remain outstanding.
 
-**Review path:** Michelle uploads this draft to her personal GitHub. Camila performs Human QA. Feedback is corrected. Only after Camila confirms QA PASS does Michelle transfer the approved files to the team GitHub. Lisa's publication approval is a separate gate. This revision (v6) is for Camila's final Human QA review. Lisa's outstanding approvals and the open client items do not block the academic Human QA, but the newsletter stays NOT READY TO SEND.
+**Review path:** Michelle uploaded C4-A02 v6 to her personal GitHub; Camila Chocontá confirmed Human QA PASS on December 2, 2026, with no further content or design revisions needed for academic submission. The next step is to transfer the approved files to the team GitHub and mark C4-A02 Done in the official Content Calendar. Lisa's publication approval is a separate gate; outstanding client items do not reverse the academic QA PASS. The newsletter remains **NOT READY TO SEND**.
 
 # Email: Partner newsletter (thank-you, family resources, referring a family)
 
@@ -17,7 +17,7 @@ Revision: v6. Supersedes C4-A02-copy-v5.md. C4-A02-copy-v1.md to C4-A02-copy-v5.
 - **Sender and sending method:** Lisa Fisher, Rya Rightsizing (assumption: validate with client). Sending method: [NEEDS CLIENT INPUT: sending tool]. The tool register lists Claude for drafting only and has no sending tool.
 - **Tone used:** Follow-up row of the voice-and-tone.md situation table ("Sincere, personal, brief"), with a peer-to-peer partner register. voice-and-tone.md has no confirmed partner tone ([TBC]); this is an assumption to validate.
 
-**Dependencies (statuses as reported for Camila's Human QA; content checked against materials supplied by Michelle)**
+**Dependencies (statuses reported during the academic Human QA; content checked against materials supplied by Michelle)**
 
 *Source and limits.* Statuses come from Michelle's relay of Camila's feedback (Dec 2, 2026) and earlier project notes. The latest team Content Calendar still could not be read in this Claude session (the team repository was not accessible), and the older calendar snapshot ("Not started" for C2-A09 and C3-A01) was not relied on. The content checks below were made against reference materials Michelle supplied in this session, not against live pages or public URLs. **"Done" in the academic calendar does not mean publicly published or approved by Lisa.**
 
@@ -171,7 +171,7 @@ Not applicable. The resources it links to are separate assets (C2-A04, C2-A09, C
 
 ## Disclosure and open items
 - **AI disclosure needed (guardrails.md §3)?** No. The email is text only, with no AI-generated images, quotes or testimonials.
-- **Calendar AI wording (proposed, not applied):** "AI-assisted draft; Human QA pending." No marketing-team review is claimed, because none has happened.
+- **Calendar AI wording (proposed, not applied):** "AI-assisted; Human QA PASS — Camila Chocontá — Dec 2, 2026." Academic approval is confirmed; Lisa's publication approval is still pending.
 - **Assumptions to validate with the client:**
   1. Lisa Fisher is the sender, and "we" is acceptable in her voice (voice-and-tone.md leaves "we" vs. first person [TBC]).
   2. The referral steps in "Referring a family" (Lisa to confirm).
@@ -186,9 +186,9 @@ Not applicable. The resources it links to are separate assets (C2-A04, C2-A09, C
 ## Calendar update
 Proposed only. The calendar has not been modified.
 - **AI use:** AI-assisted
-- **AI disclosure:** AI-assisted draft; Human QA pending.
+- **AI disclosure:** AI-assisted; Human QA PASS — Camila Chocontá — Dec 2, 2026.
 - **Output link:** outputs/rya-rightsizing/C4-A02/
-- **Status:** In review (proposed, after Michelle's go-ahead). Not Done.
+- **Status:** Done (to be updated in the official team Content Calendar after the approved files are uploaded; not yet applied here).
 
 ---
 
@@ -208,11 +208,11 @@ Proposed only. The calendar has not been modified.
 | Words and phrases | Pass | No "free", "sessions", "minimum", "Metro Vancouver" or "junk". CTA is not on the approved list (flag 1), and Lisa decides it. |
 | Privacy | Pass | No client names, stories or photos. No recipient data used. |
 | Accessibility | Pass | Email SKILL.md §4 requires plain language, descriptive link text, no meaning carried only by images, alt text on any image, and readability on a phone. It sets no pixel size. brand-book.md §12 sets body text at a 16 px screen minimum with no footer exception, so all visible text, including the footer, is 16 px or larger. The hidden preheader intentionally uses 1 px. Contrast per brand-book.md §11: Slate on white 6.9, Deep Blue links on white 4.9. No images. |
-| AI disclosure | Pass | No AI images or quotes. Draft is labelled "AI-assisted draft; Human QA pending." |
+| AI disclosure | Pass | No AI images or quotes. Academic Human QA PASS is recorded; the newsletter remains NOT READY TO SEND. |
 | Follows guardrails.md | Pass | Needs Lisa's approval before sending. |
 
-## Human QA checklist (SKILL.md §5), for Camila to answer yes or no
-*Note for Camila: item 9 was checked by Claude against the materials Michelle supplied (landing-page screenshot, v4 PDF, C3-A01 copy-v2). Please confirm those are the final versions, and see flags 8 to 10.*
+## Human QA checklist (SKILL.md §5) — Academic PASS confirmed by Camila; send-stage checks remain open
+*Academic Human QA: Camila Chocontá confirmed PASS on December 2, 2026. The questions below remain documented for the handoff and pre-send checks. Item 9 was checked against Michelle's supplied reference materials; live and Lisa-approved versions must still be confirmed before sending.*
 
 1. Would the recipient know within the first two lines why this email is for them?
 2. Does each email ask for one thing that is easy to do?
