@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<!--
+  Station: email · Asset ID: C4-A02 · Date: 2026-12-02
+  Status: DRAFT — Awaiting final Human QA. NOT READY TO SEND. Not approved by Lisa. No QA PASS claimed.
+  Text matches C4-A02-copy-v6.md (plain-text version) exactly. Visible draft tags are intentional; remove them only after each item is confirmed.
+
+  Replace every placeholder before sending:
+  {{first_name | default: "there"}}  (proposed merge-field expression; the actual syntax and the fallback "there" must be configured and tested in the selected email platform; none is selected yet)
+  {{tracked_url_c2_a04}} {{tracked_url_c3_a01}} {{tracked_url_c2_a09}}
+      Each is a FINISHED tracked URL built from a verified public URL (see C4-A02-sources.md, "URL construction"):
+      UTM string = utm_source=email&utm_medium=newsletter&utm_campaign=C4&utm_content=C4-A02
+      Separator: "?" if the base URL has no query string; "&" if it already has one; none if it ends in "?" or "&".
+      Re-attach any #fragment at the end. Write each "&" as "&amp;" inside an href. Open every link before sending.
+  {{mailing_address}} {{consent_basis_line}} {{unsubscribe_link}}
+
+  SEND GATE: remove any resource bullet whose URL is not verified live and approved by Lisa, or whose live version does not match its description. If a bullet is removed, update “three” in the intro line.
+  A calendar "Done" status is not publication or approval.
+  Accessibility: no images; descriptive link text; 16 px minimum for all visible text (brand-book.md section 12); the hidden preheader intentionally uses 1 px;
+  Slate #505C62 on white 6.9:1; Deep Blue #557687 links on white 4.9:1 (brand-book.md section 11).
+-->
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Thank you, and a few resources for families</title>
+</head>
+<body style="margin:0;padding:0;background-color:#F8F7F2;">
+<!-- Preview text -->
+<div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;color:#F8F7F2;">A thank-you, resources for families, and how to reach Rya Rightsizing.</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F8F7F2;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+      <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background-color:#FFFFFF;border-top:4px solid #CA8161;">
+        <tr>
+          <td style="padding:32px 32px 8px 32px;font-family:'Pontano Sans',Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;color:#505C62;">
+
+            <p style="margin:0 0 16px 0;">Hello {{first_name | default: "there"}},</p>
+
+            <p style="margin:0 0 16px 0;">Thank you for the care you bring to the families you work with. Helping a parent move from a long-time home is a big step, and families often look for someone they can trust.</p>
+
+            <p style="margin:0 0 16px 0;">Rya Rightsizing offers rightsizing and downsizing support for older adults and their families in North Vancouver, West Vancouver and the Sea to Sky corridor. <span style="background-color:#EFE3D7;color:#505C62;">[VERIFY: service-area boundaries, Lisa to confirm]</span> Here are three resources you may find useful when supporting families:</p>
+
+            <ul style="margin:0 0 16px 0;padding-left:22px;">
+              <li style="margin:0 0 12px 0;"><strong>Home-transition checklist:</strong> a simple checklist for preparing a home transition while keeping the older adult involved in decisions. <a href="{{tracked_url_c2_a04}}" style="color:#557687;text-decoration:underline;">Visit the home-transition checklist page</a></li>
+              <li style="margin:0 0 12px 0;"><strong>Local rightsizing guide:</strong> what families may want to consider first when helping a parent rightsize. <a href="{{tracked_url_c3_a01}}" style="color:#557687;text-decoration:underline;">Read the local rightsizing guide</a></li>
+              <li style="margin:0 0 12px 0;"><strong>Referral card:</strong> who Rya helps, where we work, and how to arrange a brief introduction with Lisa. <a href="{{tracked_url_c2_a09}}" style="color:#557687;text-decoration:underline;">View the referral card</a></li>
+            </ul>
+
+            <h2 style="margin:24px 0 8px 0;font-family:'Playfair Display',Georgia,'Times New Roman',serif;font-size:22px;line-height:1.3;font-weight:normal;color:#505C62;">Referring a family</h2>
+
+            <p style="margin:0 0 16px 0;">If a family you know may benefit, you can begin with a brief introduction with Lisa. A complimentary consultation, in-home or virtual, is then the next step for the family, held at their pace. Please share a family’s contact details only with their permission. <span style="background-color:#EFE3D7;color:#505C62;">[NEEDS CLIENT INPUT: Lisa to confirm referral process]</span> <span style="background-color:#EFE3D7;color:#505C62;">[ASSUMPTION – validate with Lisa: permission sentence]</span></p>
+
+            <p style="margin:0 0 20px 0;">If you work with a community organization, please share these resources only where your organization’s policies allow.</p>
+
+            <!-- Single CTA line (calendar wording, preserved). No button. Final wording and primary action: Lisa to decide. -->
+            <p style="margin:0 0 16px 0;">Contact Rya or refer a family who may benefit: <a href="mailto:lisa@ryarightsizing.com" style="color:#557687;text-decoration:underline;">lisa@ryarightsizing.com</a> or 604.902.8211. <span style="background-color:#EFE3D7;color:#505C62;">[CTA: Lisa to decide wording and primary action]</span></p>
+
+            <p style="margin:0 0 4px 0;">With thanks,</p>
+            <p style="margin:0 0 24px 0;">Lisa Fisher<br>Rya Rightsizing</p>
+
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:16px 32px 28px 32px;border-top:1px solid #D7DFE2;font-family:'Pontano Sans',Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#505C62;">
+            <p style="margin:0 0 8px 0;">Rya Rightsizing · Lisa Fisher<br>{{mailing_address}}<br>lisa@ryarightsizing.com · 604.902.8211<br><a href="https://www.ryarightsizing.com/?utm_source=email&amp;utm_medium=newsletter&amp;utm_campaign=C4&amp;utm_content=C4-A02" style="color:#557687;text-decoration:underline;">ryarightsizing.com</a></p>
+            <p style="margin:0;">You are receiving this email because {{consent_basis_line}}. <a href="{{unsubscribe_link}}" style="color:#557687;text-decoration:underline;">Unsubscribe</a></p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>
