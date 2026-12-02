@@ -1,10 +1,10 @@
 Station: email (sources)
 Date: 2026-12-02
 Asset ID: C4-A02
-Status: DRAFT — Awaiting final Human QA
+Status: HUMAN QA PASS — Camila Chocontá — December 2, 2026 (academic approval). NOT READY TO SEND.
 Pairs with: C4-A02-copy-v6.md and C4-A02-email.html (text must match exactly)
 
-**Review path:** Michelle uploads to her personal GitHub, Camila performs Human QA, feedback is corrected, and only after Camila confirms QA PASS does Michelle transfer the approved files to the team GitHub. No QA PASS is claimed for this asset. Lisa's publication approval is a separate gate. This revision is for Camila's final Human QA review. **The newsletter remains NOT READY TO SEND.**
+**Review path:** Michelle uploaded C4-A02 v6 to her personal GitHub. Camila Chocontá confirmed Human QA PASS on December 2, 2026, with no further content or design revisions required for academic submission. Transfer the approved files to the team GitHub and mark C4-A02 Done in the official Content Calendar. Lisa's publication approval is separate, and **the newsletter remains NOT READY TO SEND**.
 
 ## Files reviewed
 Read: calendar/content-calendar.csv (all rows; C4-A02 in full) · skills/content/email/SKILL.md · context/brand-book.md · context/voice-and-tone.md · context/guardrails.md · context/offer.md · context/personas.md · context/positioning.md · context/marketing-plan.md · playbook/tool-register.md · outputs/README.md · CLAUDE.md.
