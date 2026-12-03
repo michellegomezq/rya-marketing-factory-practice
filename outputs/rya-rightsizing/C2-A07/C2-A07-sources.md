@@ -3,7 +3,7 @@
 **Asset:** A Gentle Introduction to Rightsizing  
 **Owner:** Michelle Gomez  
 **Status:** DRAFT — Awaiting Human QA  
-**Date:** 2026-12-02
+**Date:** 2026-12-02 (QA revision)
 
 ## 1. Content and brand references
 
@@ -25,7 +25,7 @@ Internal filenames above identify project references, not public links or indepe
 | InVideo AI | Original narrated video, stock footage and original caption export; retained selected scenes and AI voice. | Student reports stock footage is authorized; confirm applicable stock and narration usage terms before publication. Individual stock IDs are not available in this record. |
 | Kling AI — team account | Supplementary moving footage, including home interiors, belongings and moving-related imagery. | Internal reuse of team clips was agreed by Cami and Nico; confirm clip provenance, tool-use terms, disclosure and watermark acceptability before external publication. |
 | ChatGPT | Visual reference concepts, branded opening overlay, vertical-video frame, and CTA/end-card design assistance. | AI-assisted graphics; review against the official brand assets. |
-| Rya supplied photographs | Real photos of Lisa and a photo of Lisa with Raija, included to illustrate the founder story. | Exact filenames, provenance and consent for this specific use need confirmation. Prior production guidance prohibited Raija imagery; its inclusion in this draft is a QA exception requiring explicit approval or replacement. |
+| Rya supplied photographs | Real photos of Lisa and a photo of Lisa with Raija, included to illustrate the founder story. | Michelle confirms Lisa supplied these photos for use in the student project. The specific Lisa/Raija image is subject to an earlier production restriction; ask the reviewer to confirm that the supplied-photo authorization covers this image, or obtain specific confirmation from Lisa. No claim of external publication permission is made. |
 | CapCut | Video assembly, overlays, audio extraction/mixing, captions and MP4 export. | Confirm music track name, source and reuse licence. Intro music was added during editing; prior prompt specified no music, so this departure needs QA approval or removal. |
 
 ## 3. AI production and review record
@@ -44,7 +44,7 @@ Internal filenames above identify project references, not public links or indepe
 - Human QA by teammate; verify video/caption synchronization, readability, audio level and visible watermarks.
 - Confirm Lisa Fisher's founder story, service area and wording; the 20+ years claim refers only to education and student support, not rightsizing experience.
 - Confirm correct pronunciations of Rya and Raija and permission to name Better at Home.
-- Confirm original photo filenames and consent for all identifiable people, particularly the Lisa/Raija photo; confirm the source/permission of any stairs3 portrait if used.
+- Record original photo filenames if available. Lisa supplied these photos for project use, according to Michelle; confirm the scope for the specific Lisa/Raija photo against earlier guidance, and external publication permissions.
 - Confirm service scope and CTA language (coordination of movers, not provision of transportation or full-service packing).
 - Confirm stock, music, AI-tool licences, actual tool-register entries, and original prompts where available.
 - Confirm permissions for external publication and channel sharing with the relevant approvers. No external release until required approvals are received.
@@ -52,3 +52,9 @@ Internal filenames above identify project references, not public links or indepe
 ## 5. Delivery
 
 MP4: `C2-A07-final.mp4`, stored in the professor's OneDrive under Group 05 / C2-A07. See `C2-A07-video-link.md` for the access-restricted link and specifications. The personal repository holds the draft pending Human QA; only the QA-approved version is transferred to the team repository.
+
+## 6. Human QA revision
+
+- Removed the duplicated SRT cues at 01:10, 02:46 and 03:53 (original cues 37, 99 and 134); remaining cue timings are unchanged and numbering is sequential. Sampled frames of the exported MP4 did not show the duplicates. Updated narration document: `C2-A07-copy-v2.md`.
+- Added `C2-A07-talk-outline.md` and a separate 14-slide companion deck in `slide-deck/`, derived from the completed video's narrative, not an assertion that all slides appear literally in the MP4. Brand-inspired colours and substitute serif/sans fonts are used in this companion draft; verify exact brand typography before release.
+- Calendar note to record: original plan specified team narration over photographs/slides; edited draft uses a generic AI-generated voice and illustrative AI footage, disclosed in the video. Final approval pending.
